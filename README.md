@@ -1,1 +1,1 @@
-Some random Tul templates created form myself. Claude wrote the python script.
+Some random Tul templates created for myself. Claude wrote the python script.
